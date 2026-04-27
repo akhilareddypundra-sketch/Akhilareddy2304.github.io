@@ -1,0 +1,203 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Portfolio Website">
+  <title>Akhilareddy Portfolio</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif;}
+    body {background:#0f172a; color:white; line-height:1.6; scroll-behavior:smooth;}
+    nav {
+      position:fixed; top:0; width:100%; background:#1e293b;
+      display:flex; justify-content:space-between; padding:15px 30px;
+      z-index:1000;
+    }
+    nav a {color:white; text-decoration:none; margin:0 10px;}
+    nav a:hover {color:#38bdf8;}section {padding:80px 20px; min-height:100vh;}
+.hero {
+  display:flex; flex-direction:column; justify-content:center;
+  align-items:center; text-align:center;
+}
+.hero h1 {font-size:3rem; color:#38bdf8;}
+.hero button {
+  margin-top:20px; padding:10px 20px;
+  border:none; background:#38bdf8; color:white;
+  cursor:pointer; border-radius:5px;
+}
+.hero button:hover {background:#0284c7;}
+
+.projects-container, .skills-container {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:20px;
+}
+
+.card {
+  background:#1e293b;
+  padding:20px;
+  border-radius:10px;
+  transition:transform 0.3s;
+}
+.card:hover {transform:translateY(-10px);}
+
+.progress {
+  background:#334155;
+  border-radius:10px;
+  overflow:hidden;
+  margin:10px 0;
+}
+.progress-bar {
+  height:10px;
+  background:#38bdf8;
+}
+
+form {
+  display:flex;
+  flex-direction:column;
+  max-width:400px;
+  margin:auto;
+}
+form input, form textarea {
+  margin:10px 0;
+  padding:10px;
+  border:none;
+  border-radius:5px;
+}
+form button {
+  padding:10px;
+  background:#38bdf8;
+  border:none;
+  color:white;
+  cursor:pointer;
+}
+
+footer {
+  text-align:center;
+  padding:20px;
+  background:#1e293b;
+}
+
+@media(max-width:768px){
+  .hero h1 {font-size:2rem;}
+  nav {flex-direction:column; align-items:center;}
+}
+
+  </style>
+</head>
+<body>  <nav>
+    <h2>Akhilareddy Portfolio</h2>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>  <section id="home" class="hero">
+    <h1>Akhilareddy</h1>
+    <h3>Web Developer / AR-VR Enthusiast</h3>
+    <p>Building creative digital experiences.</p>
+    <button onclick="document.getElementById('projects').scrollIntoView()">View My Work</button>
+  </section>  <section id="about">
+    <h2>About Me</h2>
+    <p>I am AkhilaReddy, a passionate B.Tech student specializing in Artificial Intelligence and Machine Learning. I am highly interested in emerging technologies like AI and software development. I enjoy learning new skills and working on creative technical projects.</p><h3>Career Objective</h3>
+<p>Aspiring AI & Machine Learning student passionate about building intelligent solutions using data, algorithms, and emerging technologies. Seeking opportunities to apply my skills in real-world projects and grow as an AI professional.</p>
+
+<h3>Personal Details</h3>
+<p><strong>Name:</strong> P. Akhila Reddy</p>
+<p><strong>Date of Birth:</strong> 11 June 2007</p>
+<p><strong>Gender:</strong> Female</p>
+<p><strong>Address:</strong> Jagityal, Telangana</p>
+<p><strong>Father:</strong> P Mahipal Reddy</p>
+<p><strong>Mother:</strong> P. Mamatha</p>
+
+<h3>Educational Details</h3>
+<p>10th GPA: 9.3</p>
+<p>Intermediate: 97.8%</p>
+<p>Currently pursuing B.Tech in Artificial Intelligence and Machine Learning</p>
+
+  </section>  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-container">
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Personal responsive website project.</p>
+        <p>HTML, CSS, JavaScript</p>
+      </div>
+      <div class="card">
+        <h3>AR App</h3>
+        <p>Built an AR project using Unity.</p>
+        <p>Unity, C#</p>
+      </div>
+      <div class="card">
+        <h3>Mini Project</h3>
+        <p>College project implementation.</p>
+        <p>C Programming</p>
+      </div>
+    </div>
+  </section>  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <div>
+        <p>C Programming</p>
+        <div class="progress"><div class="progress-bar" style="width:85%"></div></div>
+      </div>
+      <div>
+        <p>Computer Fundamentals</p>
+        <div class="progress"><div class="progress-bar" style="width:80%"></div></div>
+      </div>
+      <div>
+        <p>Problem Solving</p>
+        <div class="progress"><div class="progress-bar" style="width:75%"></div></div>
+      </div>
+      <div>
+        <p>Communication Skills</p>
+        <div class="progress"><div class="progress-bar" style="width:85%"></div></div>
+      </div>
+      <div>
+        <p>Data Structures</p>
+        <div class="progress"><div class="progress-bar" style="width:70%"></div></div>
+      </div>
+    </div><h3>Hobbies</h3>
+<p>Learning new technologies | Reading books | Exploring AI tools</p>
+
+  </section>  <section id="resume">
+    <h2>Resume</h2>
+    <a href="resume.pdf" download>
+      <button>Download Resume</button>
+    </a>
+  </section>  <section id="contact">
+    <h2>Contact Me</h2>
+    <p><strong>Email:</strong> akhilareddypundra@gmail.com</p>
+    <p><strong>LinkedIn:</strong> Akhila Reddy</p><form>
+  <input type="text" placeholder="Your Name" required>
+  <input type="email" placeholder="Your Email" required>
+  <textarea placeholder="Your Message"></textarea>
+  <button type="submit">Send Message</button>
+</form>
+
+  </section>  <footer>
+    <p>© 2026 Akhil Reddy | Follow me on LinkedIn | GitHub | Instagram</p>
+  </footer>  <script>
+    // Simple fade-in animation
+    const sections = document.querySelectorAll('section');
+
+    window.addEventListener('scroll', () => {
+      sections.forEach(section => {
+        const position = section.getBoundingClientRect().top;
+        if(position < window.innerHeight - 100){
+          section.style.opacity = 1;
+          section.style.transform = 'translateY(0px)';
+        }
+      });
+    });
+
+    sections.forEach(section => {
+      section.style.opacity = 0;
+      section.style.transform = 'translateY(50px)';
+      section.style.transition = 'all 0.8s ease';
+    });
+  </script></body>
+</html>
